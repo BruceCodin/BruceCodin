@@ -6,6 +6,13 @@ I'm a trainee data consultant based in London. I hold both a Bachelor's and Mast
 I have experience working with AWS cloud resources, building data pipelines and performing data analysis using streamlit and tableau.
 I'm passionate about learning new technologies and building practical applications. Any feedback on my projects or code would be greatly appreciated as I continue to grow in this field!
 
+## What I Build
+- 📊 Data dashboards and analytics applications
+- 🌐 Data-driven web applications with Flask & Jinja
+- ☁️ Cloud-based pipelines using AWS, Terraform, and Docker
+- 📈 Interactive visualisations with Streamlit and Tableau
+
+
 # Technologies & Tools
 
 ## Cloud & Infrastructure
@@ -24,6 +31,12 @@ I'm passionate about learning new technologies and building practical applicatio
 ## Data Visualization & Dashboarding
 ![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+## Frontend & Web Development
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Jinja](https://img.shields.io/badge/-Jinja-B41717?style=flat-square&logo=jinja&logoColor=white)
 
 ## Other Technologies
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
